@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi página personal</title>
+
+  <style>
+    body {
+      background-color: #f0f8ff;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .contenedor {
+      max-width: 600px;
+      margin: 50px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    img {
+      width: 150px;
+      border-radius: 50%;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #2a7ae2;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1d5bbf;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="contenedor">
+    <h1>Victor Alvarez</h1>
+    <img src="foto.jpg" alt="Mi foto">
+    <p>Estoy aprendiendo a crear páginas web desde cero.</p>
+    <button onclick="mensaje()">Saludar</button>
+  </div>
+
+  <script>
+    function mensaje() {
+      alert("¡Gracias por visitar mi página!");
+    }
+  </script>
+
+</body>
+</html>
+
